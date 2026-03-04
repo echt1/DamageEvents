@@ -1,6 +1,6 @@
 name: DamageEvents
 version: 1.0.0
-main: de.damageevents.plugin.DamageEventPlugin
+main: dev.damageevents.DamageEventPlugin
 api-version: '1.21.11'
 description: Beim Schaden nehmen passiert ein zufälliges Event!
 author: DamageEvents
