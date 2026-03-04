@@ -1,0 +1,17 @@
+name: DamageEvents
+version: 1.0.0
+main: dev.damageevents.plugin.DamageEventPlugin
+api-version: '1.21.11'
+description: Beim Schaden nehmen passiert ein zufälliges Event!
+author: DamageEvents
+
+commands:
+  damageevents:
+    description: DamageEvents Plugin steuern
+    usage: /damageevents <on|off|status>
+    permission: damageevents.admin
+
+permissions:
+  damageevents.admin:
+    description: Kann das Plugin steuern
+    default: op
